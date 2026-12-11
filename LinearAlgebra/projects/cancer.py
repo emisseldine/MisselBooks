@@ -21,7 +21,7 @@ def cross_validate_boolean(X,y,folds=5):
 from sklearn.datasets import load_breast_cancer
 cancer = load_breast_cancer()
 # # uncomment lines 25-28 to see the data set
-# # or view the whole data set at https://github.com/emisseldine/OpenLinear/blob/main/data/WI_breast_cancer
+# # or view the whole data set at https://github.com/emisseldine/LinearAlgebra/blob/main/data/cancer
 # print(cancer.feature_names) # 30 attributes
 # print(cancer.data)          #569 x 30 attribute matrix
 # print(cancer.target_names)  # 2 targets
